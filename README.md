@@ -1,16 +1,142 @@
-# React + Vite
+# 🛒 QuickCart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Grocery Ecommerce frontend built with React, Tailwind CSS, Zustand, React Router, and Vite.  
+Designed with a strong focus on **performance, responsive UI, and modern frontend architecture.
+---
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- ⚡ **Route-based code splitting** with React.lazy + Suspense
+- 🖼️ **Lazy-loaded product images**
+- 🛍️ **Category-based product browsing**
+- 🛒 **Persistent cart management** using Zustand
+- ➕ Increase / decrease quantity
+- ❌ Remove items from cart
+- 💳 Multi-step checkout flow
+- ✅ Address and payment validation
+- 🎉 Order success page
+- 📱 Fully responsive (mobile + tablet + desktop)
+- 🔔 Toast notifications
+- 🚫 Empty cart and loading states
+- 🛡️ Error-safe routing for SPA deployment
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Technology | Purpose |
+|------------|---------|
+| React | UI development |
+| Tailwind CSS | Styling |
+| Zustand | State management |
+| React Router | Routing |
+| Vite | Build tool |
+| React Hot Toast | Notifications |
+| Lucide React | Icons |
+
+---
+
+## 📊 Performance
+
+Lighthouse results (production build):
+
+- ⚡ **Performance:** 93
+- ♿ **Accessibility:** 91
+- 🛡️ **Best Practices:** 100
+- 🔍 **SEO:** 92
+
+Core Web Vitals:
+
+- **LCP:** 0.63s
+- **CLS:** 0
+- **INP:** ~80ms
+
+---
+
+## 📂 Project Structure
+
+```bash
+QuickCart/
+├── public/
+├── src/
+│   ├── Components/
+│   ├── Pages/
+│   ├── Routes/
+│   ├── Global_State/
+│   └── data/
+├── package.json
+├── vite.config.js
+└── vercel.json
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/quickcart.git
+cd quickcart
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview production build:
+
+```bash
+npm run preview
+```
+
+---
+
+## 🌐 Deployment
+
+Deployed on **Vercel**.
+
+For React Router SPA support:
+
+```json
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
+```
+
+---
+
+## 💡 What I Learned
+
+- Route-based code splitting
+- Image optimization and lazy loading
+- State management with Zustand
+- Responsive UI design
+- Lighthouse performance optimization
+- SPA deployment with Vercel
+- UX patterns (loading, empty, success, validation states)
+
+---
+
+
+⭐ If you found this project interesting, consider giving it a star!
