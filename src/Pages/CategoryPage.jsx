@@ -61,13 +61,10 @@ const { categoryName } = useParams();
 
 const meta=categoryMeta[categoryName];
 
-  
-
   const filteredProducts = products.filter((product) => {
     return product.category === categoryName;
   });
 
-  
 
   return (
     <div className="min-h-screen bg-[#0A0A0A] text-white px-6 py-6 lg:px-8">

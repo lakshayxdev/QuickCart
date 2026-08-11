@@ -7,7 +7,6 @@ const Footer = () => {
 
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
 
-          {/* Brand */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-3 mb-4">
               <div className="w-11 h-11 rounded-2xl bg-green-500/10 border border-green-500/20 flex items-center justify-center">
@@ -29,22 +28,8 @@ const Footer = () => {
               dairy, snacks and everyday essentials with a smooth and modern
               shopping experience.
             </p>
-
-            {/* Socials */}
-            {/* <div className="flex items-center gap-3 mt-6">
-              {[Instagram, Twitter,  Mail].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="w-10 h-10 rounded-xl border border-zinc-800 bg-zinc-900 flex items-center justify-center text-zinc-400 hover:text-white hover:border-zinc-700 transition-all duration-200"
-                >
-                  <Icon size={18} />
-                </a>
-              ))}
-            </div> */}
           </div>
 
-          {/* Quick Links */}
           <div>
             <h4 className="text-white font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-3 text-zinc-400 text-sm">
@@ -55,7 +40,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Support */}
           <div>
             <h4 className="text-white font-semibold mb-4">Support</h4>
             <ul className="space-y-3 text-zinc-400 text-sm">
@@ -68,14 +52,10 @@ const Footer = () => {
 
         </div>
 
-        {/* Divider */}
         <div className="my-8 h-px bg-gradient-to-r from-transparent via-zinc-800 to-transparent" />
 
-        {/* Bottom */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-zinc-500">
           <p>© 2026 QuickCart. All rights reserved.</p>
-
-         
         </div>
 
       </div>

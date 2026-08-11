@@ -7,16 +7,12 @@ import toast from "react-hot-toast";
 
 const ProductCard = ({ product }) => {
   const addItem=MyCartStore((state) => state.addItem);
-  // const cart=MyCartStore((state) => state.cart);
   const decreaseQty=MyCartStore((state) => state.decreaseQty);
   const increaseQty=MyCartStore((state) => state.increaseQty);
-  // const cartItem=cart.find((item) => item.id === product.id);
   const cartItem = MyCartStore((state) => state.cart.find((item) => item.id === product.id));
     
   return (
     <div className="group rounded-3xl border border-zinc-800 bg-[#111111] p-4 hover:border-zinc-700 hover:-translate-y-1 transition-all duration-300 shadow-lg shadow-black/20">
-
-      {/* Image Placeholder */}
      <div className="aspect-square rounded-2xl bg-zinc-900 overflow-hidden mb-4 border border-zinc-800">
   <img
     src={product.image}
@@ -26,23 +22,18 @@ const ProductCard = ({ product }) => {
     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
   />
 </div>
-
-      {/* Category */}
       <p className="text-xs text-zinc-500 mb-1 uppercase tracking-wide">
         {product.category}
       </p>
 
-      {/* Name */}
       <h3 className="font-semibold text-white leading-snug line-clamp-2 min-h-[44px]">
         {product.name}
       </h3>
 
-      {/* Quantity */}
       <p className="text-sm text-zinc-400 mt-2">
         {product.quantity}
       </p>
 
-      {/* Price + Button */}
       <div className="mt-4 flex items-center justify-between gap-3">
         <div>
           <p className="font-bold text-lg text-white">

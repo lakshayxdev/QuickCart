@@ -71,10 +71,8 @@ const handlePlaceOrder = async () => {
 
         <div className="grid lg:grid-cols-[1fr_380px] gap-8">
 
-          {/* LEFT SIDE */}
           <div className="space-y-6">
 
-            {/* Address */}
            <div className="space-y-4">
   <div>
     <div className="space-y-2">
@@ -121,7 +119,6 @@ const handlePlaceOrder = async () => {
     />
   </div>
 
-  {/* Live Preview */}
   <div className="rounded-2xl bg-zinc-900 border border-zinc-800 p-4 mt-2">
     <div className="flex items-center gap-2 mb-2">
       <span className="px-2 py-1 rounded-lg bg-green-500/10 text-green-400 text-xs font-semibold">
@@ -145,10 +142,8 @@ const handlePlaceOrder = async () => {
   </div>
 </div>
 
-            {/* Payment */}
            <div className="space-y-3">
             <h1 className="text-2xl font-semibold ">Select Payment Method</h1>
-  {/* UPI */}
   <div
     onClick={() => setPaymentMethod("upi")}
     className={`rounded-2xl border p-4 flex items-center justify-between cursor-pointer transition-all duration-200 ${
@@ -176,7 +171,6 @@ const handlePlaceOrder = async () => {
     )}
   </div>
 
-  {/* Card */}
   <div
     onClick={() => setPaymentMethod("card")}
     className={`rounded-2xl border p-4 flex items-center justify-between cursor-pointer transition-all duration-200 ${
@@ -204,7 +198,6 @@ const handlePlaceOrder = async () => {
     )}
   </div>
 
-  {/* COD */}
   <div
     onClick={() => setPaymentMethod("cod")}
     className={`rounded-2xl border p-4 flex items-center justify-between cursor-pointer transition-all duration-200 ${
@@ -234,7 +227,6 @@ const handlePlaceOrder = async () => {
 
 </div>
 
-            {/* Order Items */}
            <div className="space-y-4">
              <h1 className="text-2xl font-semibold ">Your Items</h1>
   {cart.map((item) => (
@@ -242,7 +234,6 @@ const handlePlaceOrder = async () => {
       key={item.id}
       className="flex items-center gap-4 rounded-2xl bg-zinc-900 border border-zinc-800 p-4"
     >
-      {/* Image Placeholder */}
       <div className="w-24 h-24 rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 shrink-0">
                      <img
                        src={item.image}
@@ -251,7 +242,6 @@ const handlePlaceOrder = async () => {
                      />
                      </div>
 
-      {/* Product Info */}
       <div className="flex-1 min-w-0">
         <p className="font-semibold truncate">
           {item.name}
@@ -261,7 +251,6 @@ const handlePlaceOrder = async () => {
         </p>
       </div>
 
-      {/* Price + Qty */}
       <div className="text-right">
         <p className="font-bold">
           ₹{item.price * item.qty}
@@ -276,7 +265,6 @@ const handlePlaceOrder = async () => {
 
           </div>
 
-          {/* RIGHT SIDE - BILL SUMMARY */}
           <div className="lg:sticky lg:top-24 h-fit rounded-3xl border border-zinc-800 bg-[#111111] p-6 shadow-2xl shadow-black/30">
 
             <h2 className="text-xl font-bold mb-6">Bill Summary</h2>
@@ -323,7 +311,6 @@ const handlePlaceOrder = async () => {
               </div>
             </div>
 
-            {/* Secure payment */}
             <div className="rounded-2xl border border-zinc-800 bg-zinc-900 p-4 mb-6">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-xl bg-green-500/10 flex items-center justify-center">
@@ -339,7 +326,6 @@ const handlePlaceOrder = async () => {
               </div>
             </div>
 
-            {/* Place order */}
             <button
   onClick={handlePlaceOrder}
   disabled={isCheckoutDisabled || isPlacingOrder}
@@ -351,7 +337,6 @@ const handlePlaceOrder = async () => {
 >
   <CheckCircle2 size={20} />
    {isPlacingOrder ? "Placing Order..." : `Place Order • ${grandTotal}`}
-  {/* Place Order • ₹{grandTotal} */}
 </button>
 
             <p className="text-xs text-zinc-500 text-center mt-4 leading-relaxed">

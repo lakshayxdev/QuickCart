@@ -68,10 +68,10 @@ const CartPage = () => {
               >
                 <div className="flex gap-4">
 
-                  {/* Image Placeholder */}
+                  {/* Image Placeholder */} 
                   <div className="w-24 h-24 rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 shrink-0">
                      <img
-                       src={item.image}
+                       src={item.image}  
                        alt={item.name}
                        className="w-full h-full object-cover"
                      />
@@ -99,7 +99,6 @@ const CartPage = () => {
                       </div>
                     </div>
 
-                    {/* Bottom Row */}
                     <div className="mt-5 flex items-center justify-between">
                       <button  onClick={() => {
     removeItem(item.id);
@@ -108,7 +107,7 @@ const CartPage = () => {
                         Remove
                       </button>
 
-                      {/* Counter */}
+                    
                       <div className="flex items-center justify-between w-24 h-10 md:w-32  rounded-full bg-green-500 text-black font-bold overflow-hidden shadow-lg shadow-green-500/20">
                         <button onClick={() => {decreaseQty(item.id)}} className="w-10 h-full flex items-center justify-center hover:bg-black/10 transition-colors">
                           <Minus size={16} />

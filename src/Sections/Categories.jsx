@@ -26,7 +26,6 @@ const ShopByCategory = () => {
     <section id="categories" className="bg-[#0A0A0A] py-16 px-3">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* Section Header */}
         <div className="flex items-end justify-between mb-10">
           <div>
             <p className="text-green-400 text-sm font-semibold tracking-wide uppercase mb-2">
@@ -45,7 +44,6 @@ const ShopByCategory = () => {
 
         </div>
 
-        {/* Categories Grid */}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-5">
           {categories.map((cat) => {
   const Icon = cat.icon;
@@ -57,7 +55,6 @@ const ShopByCategory = () => {
     >
       <div className="group relative overflow-hidden rounded-3xl border border-zinc-800 bg-[#111111] p-5 text-left hover:border-zinc-700 hover:-translate-y-1 transition-all duration-300 shadow-lg shadow-black/20 w-full">
 
-        {/* Gradient glow */}
         <div
           className={`absolute inset-0 bg-gradient-to-br ${cat.color} opacity-0 group-hover:opacity-100 transition-opacity duration-300`}
         />
